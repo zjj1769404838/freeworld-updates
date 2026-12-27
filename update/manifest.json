@@ -1,0 +1,10 @@
+{
+  "version": "0.1.1",
+  "mandatory": false,
+  "changelog": "更新链路真跑验证：检查→下载→SHA-256 校验（构件为 v0.1.0 构建 APK）",
+  "apk": {
+    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/v0.1.0/freeworld_v0.1.0.apk",
+    "sha256": "e44a5c3cacf9be0baba5504ad3201e1cca009cc5a75cda2a7809ba0b2a5b0e2e",
+    "size": 151332047
+  }
+}
