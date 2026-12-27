@@ -1,10 +1,10 @@
 {
-  "version": "0.1.9",
+  "version": "0.2.0",
   "mandatory": false,
-  "changelog": "切片一完整版 v0.1.9：三山区域+唤名光效+鹿蜀结契+采集战斗+任务图鉴+存读档+pixelfx 特效（headless/桌面/模拟器三端验证通过）",
+  "changelog": "完整版 v0.2.0：枢纽可玩闭环+轮盘手感+素材全接入+切片二~四自检全真（headless/桌面/模拟器验证）",
   "apk": {
-    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/slice1-v0.1.9/freeworld_slice1_v0.1.9.apk",
-    "sha256": "3efbd5450a38ede29f19c2d42c4491e8f9099f8a79fe83708f0c57a48adeea62",
-    "size": 153482817
+    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/v0.2.0/freeworld_slice1_v0.2.0.apk",
+    "sha256": "16e3d30f6fcaa9b83b864b79372da864a5fe3195651a74b7a07ea2e96574890b",
+    "size": 154519935
   }
 }
