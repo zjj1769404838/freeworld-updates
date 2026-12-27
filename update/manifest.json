@@ -1,10 +1,10 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mandatory": false,
-  "changelog": "更新链路真跑验证：检查→下载→SHA-256 校验（构件为 v0.1.0 构建 APK）",
+  "changelog": "原型一验证构建：模拟器安装+PROTO1 ready 标记、headless/桌面零报错、shader 精简桌面 pass=true（像素判据待真机）",
   "apk": {
-    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/v0.1.0/freeworld_v0.1.0.apk",
-    "sha256": "e44a5c3cacf9be0baba5504ad3201e1cca009cc5a75cda2a7809ba0b2a5b0e2e",
-    "size": 151332047
+    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/proto1-verify/freeworld_proto1_verify.apk",
+    "sha256": "31d56968041ed2858a608e7a4507e95d86e71c2c94cd2d1a666a19cdad812125",
+    "size": 151378960
   }
 }
