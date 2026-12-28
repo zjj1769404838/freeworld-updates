@@ -1,10 +1,10 @@
 {
-  "version": "0.2.5",
+  "version": "0.2.6",
   "mandatory": false,
-  "changelog": "完整版 v0.2.5：枢纽可玩闭环+轮盘手感+素材全接入+切片二~四自检全真（headless/桌面/模拟器验证）",
+  "changelog": "完整版 v0.2.6：枢纽可玩闭环+轮盘手感+素材全接入+切片二~四自检全真（headless/桌面/模拟器验证）",
   "apk": {
-    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/v0.2.5/freeworld_slice1_v0.2.5.apk",
-    "sha256": "e5801da211e9a532eb47fff7901abaaf75a629bdd0ac71413ee1d293b4ef4d8f",
-    "size": 155232946
+    "url": "https://github.com/zjj1769404838/freeworld-updates/releases/download/v0.2.6/freeworld_slice1_v0.2.6.apk",
+    "sha256": "1ac2e907b2084652086733d65050d3081273c3c013e44301337af5d191dbd5a3",
+    "size": 155235509
   }
 }
